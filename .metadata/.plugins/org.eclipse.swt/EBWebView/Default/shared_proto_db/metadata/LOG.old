@@ -1,2 +1,3 @@
-2026/02/20-10:19:37.337 2018 Creating DB C:\Users\2481848\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db\metadata since it was missing.
-2026/02/20-10:19:37.380 2018 Reusing MANIFEST C:\Users\2481848\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db\metadata/MANIFEST-000001
+2026/02/26-16:19:47.461 30fc Reusing MANIFEST C:\Users\2481848\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db\metadata/MANIFEST-000001
+2026/02/26-16:19:47.491 30fc Recovering log #3
+2026/02/26-16:19:47.493 30fc Reusing old log C:\Users\2481848\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db\metadata/000003.log 

@@ -4,4 +4,12 @@
   <artifactId>hospital_proj</artifactId>
   <version>0.0.1-SNAPSHOT</version>
   <packaging>pom</packaging>
+  <dependencies>
+  <dependency>
+  <groupId>org.mockito</groupId>
+  <artifactId>mockito-junit-jupiter</artifactId>
+  <version>5.21.0</version>
+  <scope>test</scope>
+  </dependency></dependencies>
+  
 </project>
